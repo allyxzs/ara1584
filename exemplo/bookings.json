@@ -1,0 +1,58 @@
+{
+  "bookings": [
+    {
+      "label": "Hotel Serra Azul",
+      "kind": "hotel",
+      "price": 1800,
+      "paid": 1800,
+      "days_before": 20,
+      "cancelled_by": "provider",
+      "issue": false
+    },
+    {
+      "label": "City tour package",
+      "kind": "package",
+      "price": 2400,
+      "paid": 1200,
+      "days_before": 35,
+      "cancelled_by": "customer",
+      "issue": false
+    },
+    {
+      "label": "Beach resort weekend",
+      "kind": "hotel",
+      "price": 1500,
+      "paid": 1500,
+      "days_before": 5,
+      "cancelled_by": "customer",
+      "issue": false
+    },
+    {
+      "label": "Boat excursion",
+      "kind": "tour",
+      "price": 420,
+      "paid": 420,
+      "days_before": 0,
+      "cancelled_by": "none",
+      "issue": true
+    },
+    {
+      "label": "Mountain lodge",
+      "kind": "hotel",
+      "price": 960,
+      "paid": 480,
+      "days_before": 12,
+      "cancelled_by": "customer",
+      "issue": false
+    },
+    {
+      "label": "Museum pass bundle",
+      "kind": "tour",
+      "price": 300,
+      "paid": 300,
+      "days_before": 40,
+      "cancelled_by": "none",
+      "issue": false
+    }
+  ]
+}
